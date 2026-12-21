@@ -1,0 +1,9 @@
+{
+  "name": "nutriplan",
+  "version": "1.0.0",
+  "description": "NutriPlan - Food, Nutrition & Fitness Planner",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

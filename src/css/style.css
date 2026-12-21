@@ -1,0 +1,200 @@
+/* NutriPlan Custom Interactive Styles */
+
+.loading {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+/* Active Category Card */
+.category-card.is-active {
+  border-color: #059669 !important;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.35), 0 4px 12px rgba(16, 185, 129, 0.15);
+  transform: translateY(-1px);
+}
+
+/* Checked Ingredient State */
+.ingredient-checked {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+
+/* Recipe List View Card */
+.recipe-list-thumb {
+  width: 11rem;
+  min-height: 9rem;
+}
+
+@media (max-width: 640px) {
+  .recipe-card-list {
+    flex-direction: column;
+  }
+  .recipe-list-thumb {
+    width: 100%;
+    height: 11rem;
+  }
+}
+
+/* Servings Stepper Control */
+.serving-stepper {
+  display: inline-flex;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.serving-stepper button {
+  width: 2.5rem;
+  height: 2.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #374151;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.serving-stepper button:hover {
+  background-color: #f3f4f6;
+}
+
+.serving-stepper .serving-value {
+  min-width: 5.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #111827;
+  padding: 0 0.5rem;
+}
+
+/* USDA / Estimated Badge */
+.usda-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: #f3f4f6;
+  color: #4b5563;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.usda-badge:hover {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.usda-badge.usda-verified {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+/* Product Scanner Quick Chips */
+.quick-chip {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.quick-chip:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* Active Nutri-Score Filter */
+.nutri-score-filter {
+  cursor: pointer;
+}
+
+.nutri-score-filter.nutri-filter-active {
+  box-shadow: 0 0 0 2px #059669, 0 2px 6px rgba(5, 150, 105, 0.25);
+  transform: translateY(-1px);
+}
+
+/* Log Product CTA Button */
+.log-product-btn:hover {
+  background-color: #047857;
+}
+
+/* Food Log Exceeded Calorie Limit Highlight */
+.calorie-exceeded-card {
+  background-color: #fef2f2 !important;
+  border: 2px solid #ef4444 !important;
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.15);
+}
+
+.calorie-exceeded-bar {
+  background-color: #ef4444 !important;
+}
+
+.calorie-alert-banner {
+  display: none;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.75rem;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+/* Food Log Item Type Badges */
+.log-type-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.6875rem;
+  font-weight: 600;
+}
+
+.badge-meal {
+  background-color: #d1fae5;
+  color: #047857;
+}
+
+.badge-product {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+
+.badge-custom {
+  background-color: #f3e8ff;
+  color: #7e22ce;
+}
+
+.logged-item-row:hover {
+  background-color: #ffffff;
+  border-color: #d1d5db;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.remove-log-item-btn:hover {
+  background-color: #fee2e2;
+}
+
+/* Sidebar Food Log Count Pill */
+#foodlog-nav-badge {
+  margin-left: auto;
+  min-width: 1.35rem;
+  height: 1.35rem;
+  padding: 0 0.4rem;
+  border-radius: 9999px;
+  background-color: #10b981;
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
